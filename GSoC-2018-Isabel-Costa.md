@@ -17,7 +17,7 @@
 TBD
 
 ## Profile Links
-[Gmail](mailto:isabelcmdcosta@gmail.com) | GSoC Blog TBD? | [Twitter](https://twitter.com/isabelcmdcosta/) | [Github](https://github.com/isabelcosta) | [LinkedIn](https://www.linkedin.com/in/isabelcmdcosta) | [Medium Blog](https://medium.com/@isabelcmdcosta) | [GSoC 2018 Idea Proposal (partial)](https://docs.google.com/document/d/1TkyLWbVyW9WHEoqFBwpE1GE6vDRf7aoITT6i7tBFKsw/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?
+[Gmail](mailto:isabelcmdcosta@gmail.com) | [GSoC Blog](https://medium.com/isabel-costa-gsoc) | [Twitter](https://twitter.com/isabelcmdcosta/) | [Github](https://github.com/isabelcosta) | [LinkedIn](https://www.linkedin.com/in/isabelcmdcosta) | [Medium Blog](https://medium.com/@isabelcmdcosta) | [GSoC 2018 Idea Proposal (partial)](https://docs.google.com/document/d/1TkyLWbVyW9WHEoqFBwpE1GE6vDRf7aoITT6i7tBFKsw/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?
 
 ## Weekly Status Report for Week 1
 

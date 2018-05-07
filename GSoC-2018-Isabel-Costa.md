@@ -2,15 +2,15 @@
 
 ## Work Hours
 
-| Days      | Hours (IST)    | Meeting             | Tool            |
+| Days      | Hours (WEST)   | Meeting             | Tool            |
 | --------- | -------------- | ------------------- | --------------- |
-| Monday    | 2:30pm-10:30pm | ------              | Slack           |
-| Tuesday   | 2:30pm-10:30pm | ------              | Slack           |
-| Wednesday | 2:30pm-10:30pm | ------              | Slack           |
-| Thursday  | 2:30pm-10:30pm | Team Weekly Meeting | Slack, Hangouts |
-| Friday    | 2:30pm-10:30pm | GSoC Happy Hour     | Slack, Zoom     |
-| Saturday  | 2:30pm-10:30pm | Team Building       | Slack, Hangouts |
-| Sunday    | 2:30pm-10:30pm | ------              | Slack           |
+| Monday    | 10:00am-6:00pm | ------              | Slack           |
+| Tuesday   | 10:00am-6:00pm | ------              | Slack           |
+| Wednesday | 10:00am-6:00pm | ------              | Slack           |
+| Thursday  | 10:00am-6:00pm | Team Weekly Meeting | Slack, Hangouts |
+| Friday    | 10:00am-6:00pm | GSoC Happy Hour     | Slack, Zoom     |
+| Saturday  | 10:00am-6:00pm | Team Building       | Slack, Hangouts |
+| Sunday    | 10:00am-6:00pm | ------              | Slack           |
 
 
 ## Short Bio

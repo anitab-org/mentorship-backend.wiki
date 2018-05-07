@@ -2,19 +2,20 @@
 
 ## Work Hours
 
-| Days      | Hours (WEST)   | Meeting             | Tool            |
-| --------- | -------------- | ------------------- | --------------- |
-| Monday    | 10:00am-6:00pm | ------              | Slack           |
-| Tuesday   | 10:00am-6:00pm | ------              | Slack           |
-| Wednesday | 10:00am-6:00pm | ------              | Slack           |
-| Thursday  | 10:00am-6:00pm | Team Weekly Meeting | Slack, Hangouts |
-| Friday    | 10:00am-6:00pm | GSoC Happy Hour     | Slack, Zoom     |
-| Saturday  | 10:00am-6:00pm | Team Building       | Slack, Hangouts |
-| Sunday    | 10:00am-6:00pm | ------              | Slack           |
+| Days      | Hours (WEST = UTC+1) | Meeting                                 | Tool            |
+| --------- | ------------------ | ----------------------------------------- | --------------- |
+| Monday    | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                  | Slack           |
+| Tuesday   | 10:00 AM - 6:00 PM | Android/iOS (All Teams) Weekly Meeting    | Slack, Zoom     |
+| Wednesday | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                  | Slack           |
+| Thursday  | 10:00 AM - 6:00 PM | Team Weekly Meeting                       | Slack, Hangouts |
+| Friday    | 10:00 AM - 6:00 PM | GSoC Happy Hour, Scrum Check-in (5:00 PM) | Slack, Zoom     |
+| Saturday  | 10:00 AM - 6:00 PM | Team Building                             | Slack, Zoom     |
+| Sunday    | 10:00 AM - 6:00 PM | ------                                    | Slack           |
 
 
 ## Short Bio
-TBD
+
+I'm a final year student of Telecommunications and Informatics Engineering at Instituto Superior Técnico. I also worked as an Android Developer for two years. TBD
 
 ## Profile Links
 [Gmail](mailto:isabelcmdcosta@gmail.com) | [GSoC Blog](https://medium.com/isabel-costa-gsoc) | [Twitter](https://twitter.com/isabelcmdcosta/) | [Github](https://github.com/isabelcosta) | [LinkedIn](https://www.linkedin.com/in/isabelcmdcosta) | [Medium Blog](https://medium.com/@isabelcmdcosta) | [GSoC 2018 Idea Proposal (partial)](https://docs.google.com/document/d/1TkyLWbVyW9WHEoqFBwpE1GE6vDRf7aoITT6i7tBFKsw/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?

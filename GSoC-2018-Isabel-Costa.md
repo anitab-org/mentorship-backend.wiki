@@ -20,6 +20,10 @@ I'm a final year student of Telecommunications and Informatics Engineering at In
 ## Profile Links
 [Gmail](mailto:isabelcmdcosta@gmail.com) | [GSoC Blog](https://medium.com/isabel-costa-gsoc) | [Twitter](https://twitter.com/isabelcmdcosta/) | [Github](https://github.com/isabelcosta) | [LinkedIn](https://www.linkedin.com/in/isabelcmdcosta) | [Medium Blog](https://medium.com/@isabelcmdcosta) | [GSoC 2018 Idea Proposal (partial)](https://docs.google.com/document/d/1TkyLWbVyW9WHEoqFBwpE1GE6vDRf7aoITT6i7tBFKsw/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?
 
+## Weekly Updates
+
+You can find my updates here: [Weekly Blog post and report status links, Scrum Check-ins, PRs sent](https://docs.google.com/document/d/1OpD7T6Ge0dEEnKBwEuc3Yw2tOUA636m_LXsH9UXB2t8/edit?usp=sharing).
+
 ## Weekly Status Report for Week 1
 
 **What have you accomplished this week (list specific items accomplished)?**

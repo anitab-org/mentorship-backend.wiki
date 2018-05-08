@@ -2,7 +2,7 @@
 
 ## Work Hours
 
-| Days      | Hours (WEST = UTC+1) | Meeting                                 | Tool            |
+| Days      | Hours (WEST = GMT+01) | Meeting                                 | Tool            |
 | --------- | ------------------ | ----------------------------------------- | --------------- |
 | Monday    | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                  | Slack           |
 | Tuesday   | 10:00 AM - 6:00 PM | Android/iOS (All Teams) Weekly Meeting    | Slack, Zoom     |

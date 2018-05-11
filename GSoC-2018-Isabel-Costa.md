@@ -3,14 +3,14 @@
 ## Work Hours
 
 | Days      | Hours (WEST = GMT+01) | Meeting                                 | Tool            |
-| --------- | ------------------ | ------------------------------------------------ | --------------- |
-| Monday    | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                  | Slack           |
-| Tuesday   | 10:00 AM - 6:00 PM | Android/iOS (All Teams) Weekly Meeting    | Slack, Zoom     |
-| Wednesday | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                  | Slack           |
-| Thursday  | 10:00 AM - 6:00 PM | Team Weekly Meeting (4:00 PM)             | Slack, Hangouts |
+| --------- | ------------------ | ------------------------------------------ | --------------- |
+| Monday    | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                   | Slack           |
+| Tuesday   | 10:00 AM - 6:00 PM | ------                                     | Slack           |
+| Wednesday | 10:00 AM - 6:00 PM | Scrum Check-in (5:00 PM)                   | Slack           |
+| Thursday  | 10:00 AM - 6:00 PM | Team Weekly Meeting (4:00 PM)              | Slack, Zoom     |
 | Friday    | 10:00 AM - 6:00 PM | GSoC Happy Hour (5:00 PM), Scrum Check-in (5:00 PM) | Slack, Zoom     |
-| Saturday  | 10:00 AM - 6:00 PM | Team Building                             | Slack, Zoom     |
-| Sunday    | 10:00 AM - 6:00 PM | ------                                    | Slack           |
+| Saturday  | 10:00 AM - 6:00 PM | ------                                     | Slack           |
+| Sunday    | 10:00 AM - 6:00 PM | ------                                     | Slack           |
 
 
 ## Short Bio

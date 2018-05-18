@@ -28,28 +28,36 @@ You can find my updates here: [Weekly Blog post and report status links, Scrum C
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+- Finished issue #3 - add .gitignore file
+- Attended Mentorship Weekly Meeting
+- Studied flask materials provided by my mentor and built sample project using Flask-RESTPlus
+- Attended GSoC Happy Hour
+- Created labels for mentorship-backend repository
+- Started working on User Registration API
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+- Problems with PC.
+- Thesis reunion and pending work. 
+- Lack of experience with backend development with Flask.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+- The PC is fixed. 
+- I’m still a newbie at backend development with flask, but I’m picking up.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+Thesis reunion will still happen once a week, and I’ll have to work a bit more to prepare for Thesis preparation. To resolve this, I will continue to follow the action items by order and hope to pick up with the schedule in the buffer time defined in the timeline.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+One working session with my mentor to get a kick start with the framework.
 
 **What do you plan to accomplish next week?**
 
-TBD
+Finish this week’s issues, and complete at least 1 issue from the next week
 
 **How does your progress compare to your project schedule?**
 
-TBD
+I’m late in the schedule, according to the action items proposed on the timeline for 1º week.

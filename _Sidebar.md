@@ -1,7 +1,7 @@
 # Mentorship Backend
 
-* Home
-* About Systers
+* [Home](https://github.com/systers/mentorship-backend/wiki)
+* [About Systers](http://systers.io/)
 * Getting Started
 * How to Contribute
 

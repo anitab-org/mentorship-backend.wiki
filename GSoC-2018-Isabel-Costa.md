@@ -61,3 +61,5 @@ Finish this week’s issues, and complete at least 1 issue from the next week
 **How does your progress compare to your project schedule?**
 
 I’m late in the schedule, according to the action items proposed on the timeline for 1º week.
+
+**Blog post for Week 1:** [Google Summer of Code | Coding Period | Week 1](https://medium.com/isabel-costa-gsoc/coding-period-week-1-e8f878f46ad9)

@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/systers/mentorship-backend/wiki)
 * [About Systers](http://systers.io/)
-* Getting Started
+* [Getting Started](https://github.com/systers/mentorship-backend/labels/First%20Timers%20Only)
 * How to Contribute
 
 **Documentation**

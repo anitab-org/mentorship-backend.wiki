@@ -63,3 +63,55 @@ Finish this week’s issues, and complete at least 1 issue from the next week
 I’m late in the schedule, according to the action items proposed on the timeline for 1º week.
 
 **Blog post for Week 1:** [Google Summer of Code | Coding Period | Week 1](https://medium.com/isabel-costa-gsoc/coding-period-week-1-e8f878f46ad9)
+
+-----
+## Weekly Status Report for Week 2
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+Submitted PR with these features:
+- Completed User actions endpoint
+- User authentication to restrict API
+- First User is an admin automatically
+- Admin user can assign new admins POST /admin/new
+- User can update its profile -> PUT /user
+- Change Password feature in PUT /user/change_password
+- Get all verified users with GET users/verified
+- Login with {username, email}+password with POST /auth
+- User registration in POST /register endpoint
+- List all users with GET /users
+- Published and shared Blog post for Week 1
+- Attended Project Weekly Meeting
+- Shared updates from the project with the community
+
+**What issues or roadblocks have you encountered this week?**
+
+- Thesis reunion and pending work.
+- Lack of experience with backend development and testing with Flask.
+
+**Have they been resolved, and if so, how?**
+
+No.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+- Thesis work will continue until the first week of June.
+- I’ve been testing with Postman, but I need to have software tests. I’m still searching for ways to test the REST API, in a modular way (e.g.: test DAO independently of testing database model, ...)
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Complete Email verification feature.
+- Have some test coverage.
+- Start Mentorship Relation feature.
+
+**How does your progress compare to your project schedule?**
+
+Late on Email verification. On time with everything else.
+
+**Blog post for Week 2:** Google Summer of Code | Coding Period | Week 2
+
+----

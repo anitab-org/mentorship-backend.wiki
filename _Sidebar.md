@@ -10,6 +10,7 @@
 * Project Requirements
 * Setup and Install
 * Database Design
+* [Commit Message Style Guide](Commit-Message-Style-Guide)
 
 **GSoC Students**
 

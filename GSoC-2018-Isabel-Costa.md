@@ -91,7 +91,7 @@ Submitted PR with these features:
 
 **Have they been resolved, and if so, how?**
 
-No.
+No. Although, I’m feeling more comfortable with developing with flask.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 

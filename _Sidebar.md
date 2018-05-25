@@ -10,6 +10,8 @@
 * Project Requirements
 * Setup and Install
 * Database Design
+* [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
+* [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
 * [Commit Message Style Guide](Commit-Message-Style-Guide)
 
 **GSoC Students**

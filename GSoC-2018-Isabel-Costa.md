@@ -112,6 +112,6 @@ N/A
 
 Late on Email verification. On time with everything else.
 
-**Blog post for Week 2:** Google Summer of Code | Coding Period | Week 2
+**Blog post for Week 2:** [Google Summer of Code | Coding Period | Week 2](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-2-4019568eabd2)
 
 ----

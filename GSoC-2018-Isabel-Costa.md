@@ -149,8 +149,9 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-- Email verification API
-- MentorshipRelation API
+- Submit PR for email verification API
+- Submit PR for mentorship relation API
+- Setup support for environment variables
 
 **How does your progress compare to your project schedule?**
 

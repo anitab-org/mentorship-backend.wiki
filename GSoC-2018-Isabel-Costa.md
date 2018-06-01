@@ -115,3 +115,43 @@ Late on Email verification. On time with everything else.
 **Blog post for Week 2:** [Google Summer of Code | Coding Period | Week 2](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-2-4019568eabd2)
 
 ----
+## Weekly Status Report for Week 3
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added initial tests #16
+- Fixed Swagger and Postman documentation #20
+- Fixed PR template #27
+- Had 1:1 with Murad, Dilushi and May
+- Created issues for bug fixes and small features #17, #18, #19, #21, #22, #23
+- Study ways to implement email verification
+
+**What issues or roadblocks have you encountered this week?**
+
+- Unable to test API resources, probably because of app structure
+- Squashing commits
+- Thesis
+
+**Have they been resolved, and if so, how?**
+
+- For tests, not yet.
+- For squashing commits, had help from Dilushi.
+- Regarding Thesis, not yet.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+- I’m still studying about it tests
+- Thesis work will end next week
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Email verification API
+- MentorshipRelation API
+
+**How does your progress compare to your project schedule?**
+
+Late on email verification and mentorship relation

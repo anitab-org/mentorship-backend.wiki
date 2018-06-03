@@ -157,4 +157,4 @@ N/A
 
 Late on email verification and mentorship relation
 
-**Blog post for Week :** Google Summer of Code | Coding Period | Week 3
+**Blog post for Week :** [Google Summer of Code | Coding Period | Week 3](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-3-349e08f7d998)

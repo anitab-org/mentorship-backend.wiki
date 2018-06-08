@@ -158,3 +158,49 @@ N/A
 Late on email verification and mentorship relation
 
 **Blog post for Week :** [Google Summer of Code | Coding Period | Week 3](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-3-349e08f7d998)
+
+----
+## Weekly Status Report for Week 4
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Created issues reported by Murad (#33, #34, #35)
+- Solved above issues
+- Created tests for app configurations (#37) 
+- Attended project weekly
+- Reviewed Mentorship Relation feature in project weekly meeting
+- Created issue for sending the expiry date on Login response #39
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Thesis final presentation
+2. API Resources Testing
+
+**Have they been resolved, and if so, how?**
+
+1. Yes, it is presented!
+2. No
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. N/A
+2. I’m still studying about it tests, planning to have a working session with Murad
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Fill 1st Evaluations
+- Complete Mentorship Relation feature
+- Have tests for API resources
+- Demo Mentorship System Backend in Community Open Session
+- [stretch goal] Do email verification
+
+**How does your progress compare to your project schedule?**
+
+Late on email verification.
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 4
+

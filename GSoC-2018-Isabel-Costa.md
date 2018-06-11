@@ -202,5 +202,5 @@ N/A
 
 Late on email verification.
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 4
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 4](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-4-52eb3bb0bf41)
 

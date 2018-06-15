@@ -204,3 +204,42 @@ Late on email verification.
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 4](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-4-52eb3bb0bf41)
 
+----
+## Weekly Status Report for Week 5
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Had 1:1 meeting with May
+2. Started working on mentorship send/listing request feature
+3. Had 1:1 meeting with Dilushi
+4. Attended Project weekly and clarified doubts about the database model and main features of the system
+5. Submitted PR #47 for sending a request (issue #10) and getting all mentorship requests (issue #46)
+6. Created new issues from bugs and feature clarification (#48, #49 and #50)
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Understand Mentorship System complex features and database model
+
+**Have they been resolved, and if so, how?**
+
+1. Yes, this was clarified in the project weekly. To have a minimum viable product in the end of this program, we simplified some features
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Complete Mentorship Relation related features (send, accept, reject, cancel requests)
+2. Setup issues for the second phase of the coding period
+3. Continue working on email verification feature
+
+**How does your progress compare to your project schedule?**
+
+Late on mentorship feature, email verification
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 5

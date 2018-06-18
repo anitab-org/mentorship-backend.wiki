@@ -242,4 +242,4 @@ N/A
 
 Late on mentorship feature, email verification
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 5
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 5](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-5-740cda442109)

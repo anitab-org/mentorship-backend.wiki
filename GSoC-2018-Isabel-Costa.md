@@ -243,3 +243,46 @@ N/A
 Late on mentorship feature, email verification
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 5](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-5-740cda442109)
+
+---
+
+## Weekly Status Report for Week 6
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted PR #41 to add support for using environment variables
+2. Submitted PR #53 for email verification - issues #7, #5 (need to fix according to the weekly meeting)
+3. Submitted PR #54 for creating the API to remove an Admin user - issue #17 (fixed logic according to the meeting)
+4. Created issue #52 to update restricted APIs to verify is user has email verified
+5. Organized issues on Zenhub according to dependant PRs and Issues
+6. Attended project weekly meeting, clarified some doubts
+
+**What issues or roadblocks have you encountered this week?**
+
+Thesis document fixes
+
+**Have they been resolved, and if so, how?**
+
+Yes, they’re done
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Have completed accept/reject/cancel/complete 
+2. Deploy Backend
+3. Share the deployed backend update with the community and ask for feedback and testing
+4. Refactor app to be able to test the API
+5. [stretch goal dependent on the stability of backend] Start working on Android Application
+
+**How does your progress compare to your project schedule?**
+
+I’m on time with the backend
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 6

@@ -285,4 +285,4 @@ N/A
 
 I’m on time with the backend
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 6
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 6](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-6-64e8660530fe)

@@ -286,3 +286,51 @@ N/A
 I’m on time with the backend
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 6](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-6-64e8660530fe)
+
+---
+
+## Weekly Status Report for Week 7
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Had a 1:1 with Murad and another 1:1 with Dilushi
+2. Submitted PR #57 for applying the Application Factory pattern (important for testing the REST API services) issue #55  (merged)
+3. Submitted PR #58 for accepting mentorship relation API (merged)
+4. Submitted PR #62 for reject a mentorship request API (merged)
+5. Submitted PR #61 for cancel a mentorship request API (merged)
+6. Submitted PR #59 to update PR template, to update requirements.txt (merged)
+7. Finished email verification feature (PR #53)
+8. Submitted PR #64 for flask-jwt-extended integration
+9. Wrote blog post about mentorship system (motivation & about)
+10. Started working on a cron job to complete a mentorship relation
+11. Started working on exporting automatically generated postman.json and swagger.json
+12. Created issues to use flask-jwt-extended instead of flask-jwt
+13. Attended project weekly (cleared features logic doubts)
+14. Created issues #66 to eventually add an extra field to explain reasoning for mentorship cancellation
+15. Created issue #65 for a delete mentorship request API
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Application factory pattern PR merge
+
+**Have they been resolved, and if so, how?**
+
+Yes, it has been merged and I can now do API testing :D
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No :D
+
+**Is further assistance necessary to resolve existing issues?**
+
+No!
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+More productive than other weeks. Still on backend
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 7

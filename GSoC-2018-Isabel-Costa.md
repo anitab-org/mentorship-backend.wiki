@@ -333,4 +333,4 @@ TBD
 
 More productive than other weeks. Still on backend
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 7
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 7](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-7-2e8e4f1b206d)

@@ -334,3 +334,50 @@ TBD
 More productive than other weeks. Still on backend
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 7](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-7-2e8e4f1b206d)
+
+-----
+
+## Weekly Status Report for Week 8
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted PR #73 for API to delete a mentorship request
+2. Submitted PR #74 for Get all mentorship requests API
+3. Submitted PR #75 to restrict GET /users API to authenticated users
+4. Submitted PR #79 with cron job to complete mentorship relation
+5. Attended Project Weekly
+6. Made Demo and presented Mentorship Systems backend on Community Open Session
+7. Got [Mentorship System by Systers](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post published on Systers Open Source Medium publication
+8. Worked with Murad to solve server deployment issues
+9. Defined minimum features for the minimum functional product
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Cron job to complete mentorship relations
+2. Server deployed was failing to receive authorization header
+
+**Have they been resolved, and if so, how?**
+
+1. Yes, its done, I tested interval and cron schedulers until I saw this working
+2. Yas! I worked with Murad to solve this issue
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+1. Have new wireframe for the minimum functional product
+2. Start working on the android app
+3. Improve overall Github documentation to guide potential contributors
+4. Decide on issues for newcomers, quality assurance (e.g.: manual and coding testing) with Dilushi
+
+**How does your progress compare to your project schedule?**
+
+On time regarding finishing the backend and heading towards the android app
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 8

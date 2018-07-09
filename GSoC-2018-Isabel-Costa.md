@@ -380,4 +380,4 @@ No
 
 On time regarding finishing the backend and heading towards the android app
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 8
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 8](https://medium.com/isabel-costa-gsoc/google-summer-code-coding-period-week-8-c10271254a67)

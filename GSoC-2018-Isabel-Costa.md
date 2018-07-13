@@ -381,3 +381,54 @@ No
 On time regarding finishing the backend and heading towards the android app
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 8](https://medium.com/isabel-costa-gsoc/google-summer-code-coding-period-week-8-c10271254a67)
+
+------
+
+## Weekly Status Report for Week 9
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Created Quality Assurance Google Docs to guide contributors to test the backend
+2. Invited newcomers to test the backend and provided documentation for that
+3. Defined minimum features and timeline for phase 3
+4. Had 1:1s with May, Murad and Dilushi
+5. Created the high fidelity UI prototype (created issue #1 for this on systers/mentorship-android repo)
+6. Studied Material Design for the wireframe
+7. Fixed bug from issue #84, PR #85
+8. Looked into Android architecture design patterns
+9. Created with Dilushi the first issue #86 regarding Quality Assurance for the backend
+10. Attended project weekly meeting
+11. Created issue and discussed Tasks feature in project meeting
+12. Reserved time of the week (available on Google Calendar) and became available to answer any questions from newcomers (AMA - Ask Me Anything sessions)
+
+**What issues or roadblocks have you encountered this week?**
+
+No
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Improve UI according to feedback given by the community
+2. Study about Clean architecture
+3. Finish Tasks feature
+4. Attend Project Weekly meeting
+5. Start User arc feature in Android application
+6. Host more AMA sessions for newcomers
+7. Create issues for newcomers (stretch goal)
+
+**How does your progress compare to your project schedule?**
+
+On time to do the Android app!
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 9

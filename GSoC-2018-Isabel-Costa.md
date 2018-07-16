@@ -431,4 +431,4 @@ N/A
 
 On time to do the Android app!
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 9
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 9](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-9-4affc5a70580)

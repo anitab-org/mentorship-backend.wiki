@@ -440,11 +440,11 @@ On time to do the Android app!
 **What have you accomplished this week (list specific items accomplished)?**
 
 - Hosted more AMA sessions
-- Had first 1:1 with Roopal, my new mentor
+- Had first 1:1 with Roopal, my new mentor and a 1:1 with Murad
 - Studied Android Architectures
 - Worked on Tasks feature
 - Fixed merge conflict of PRs #90 and #85 which are now merged
-- Created issue #94 and and submitted PR #95 to solve user registration data validation
+- Created issue #94 and submitted PR #95 to solve user registration data validation
 - Submitted PR #89 imports database URI from environment variables (persistence to DB)
 - Submitted PR #90 that adds organization field to User (occupation was already there)
 - Reviewed PR #105 regarding change password request data validation 

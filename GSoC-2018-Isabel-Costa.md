@@ -432,3 +432,49 @@ N/A
 On time to do the Android app!
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 9](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-9-4affc5a70580)
+
+-------
+
+## Weekly Status Report for Week 10
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Hosted more AMA sessions
+- Had first 1:1 with Roopal, my new mentor
+- Studied Android Architectures
+- Worked on Tasks feature
+- Fixed merge conflict of PRs #90 and #85 which are now merged
+- Created issue #94 and and submitted PR #95 to solve user registration data validation
+- Submitted PR #89 imports database URI from environment variables (persistence to DB)
+- Submitted PR #90 that adds organization field to User (occupation was already there)
+- Reviewed PR #105 regarding change password request data validation 
+
+**What issues or roadblocks have you encountered this week?**
+
+Learning Clean architecture
+
+**Have they been resolved, and if so, how?**
+
+Yes, I moved to learn another Architecture, MVVM, which seems less complex for a project being built from scratch. Clean architecture would add unnecessary  complexity for this app.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+- Have User arc completed
+- Start Mentorship Relation arc
+- Fix more bugs found from the Backend
+- Host more AMA sessions
+- Present a Demo of Phase I & II
+
+**How does your progress compare to your project schedule?**
+
+Late on the Mobile app development, should have started the User arc already
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 10

@@ -477,4 +477,4 @@ No
 
 Late on the Mobile app development, should have started the User arc already
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 10
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 10](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-10-191813534051)

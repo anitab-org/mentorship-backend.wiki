@@ -20,6 +20,8 @@ You can check existing issues that are available and not assigned to anyone. You
 
 You can find a bugs while testing and submit an issue to solve them.
 
+**Tech Stack used:** Python, Flask, Flask-RESTPlus, Flask-SQLAlchemy, ...
+
 ## Quality Assurance
 
 You can test the backend for bugs. We have a [Quality Assurance Google Docs](https://docs.google.com/document/d/1kStdMWK9K93zlsjIFbU2fODE98NK3a4nJGtYtBEyrlo/) to help you with test cases to lookup these bugs.

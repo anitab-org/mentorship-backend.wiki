@@ -478,3 +478,64 @@ No
 Late on the Mobile app development, should have started the User arc already
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 10](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-10-191813534051)
+
+-----
+
+## Weekly Status Report for Week 11
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Had 1:1s: 1 w/ May, 3 w/ Murad, 1 w/ Dilushi
+2. Hosted AMA session for newcomers
+3 Created issues on systers/mentorship-backend -> #115, #116
+4. Created issues on systers/mentorship-android -> #2, #3, #4, #5, #6, #7, #8, #9, #11
+5. Created “How to Contribute” page on Backend repository Wiki and created Wiki on systers/mentorship-android
+6. Reported bug #114, #120 and docs issue #120  on #sysbot
+7. Attended Project Weekly
+8. Exported UI screens from JustInMind UI prototype and saved them on GSoC18 folder
+9. Presented for Demo Phase I & II
+10. Shared in the community the Tasks feature logic decisions and potential scalability issue (which I researched a solution for)
+11. Add some markdown tables with some test cases on Quality Assurance issues
+12. Share the UI feedback Google Docs document for Q&A
+13. Updated the UI prototype in JustInMind tool and update the Feedback Google Docs
+14. Submitted PR #107 to solve issue #97 (already fixed merge conflicts)
+15. Had 1:1 Sammy about GitHub workflow with Sysbot and its commands
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Understanding RxJava, Android Architecture components, and best practises
+2. Tasks feature implementation
+3. Testing on Android
+
+**Have they been resolved, and if so, how?**
+
+1. Mildly
+2. No
+3. No
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. Sort of, since I’m still learning this
+2. Yes it still exists, thinking of doing a meeting to talk about this
+3. Yes, I’ll search about this, and check how it’s being done on Systers Android apps
+
+**Is further assistance necessary to resolve existing issues?**
+
+1. No, because I already got this week from Murad
+2. Meet with mentors about this
+3. Will research about this
+
+**What do you plan to accomplish next week?**
+
+1. Complete User arc and Mentorship and start Tasks arc
+2. Fix some bugs of Backend
+3. Start Tasks arc
+4. Manage more issues
+5. Attend Project Weekly
+5. Host more AMA sessions
+
+**How does your progress compare to your project schedule?**
+
+Late on the Android application
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 11

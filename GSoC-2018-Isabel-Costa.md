@@ -538,4 +538,4 @@ Late on the Mobile app development, should have started the User arc already
 
 Late on the Android application
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 11
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 11](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-11-799f11918c62)

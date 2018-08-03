@@ -539,3 +539,51 @@ Late on the Mobile app development, should have started the User arc already
 Late on the Android application
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 11](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-11-799f11918c62)
+
+-----
+
+## Weekly Status Report for Week 12
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Had 1:1 with Murad (discussed best practices for Android)
+2. Created .svg file of Current Relation icon
+3. Added Travis CI support to Android repository
+4. Submit PR #17 with my initial code (register, login, bottom nav) 
+5. List Item UI of All Members list with ConstraintLayout (on my fork only)
+6. My Profile Screen UI with ConstraintLayout (on my fork only)
+7. Hosted AMA sessions
+8. Attended project weekly
+9. Created issues important for Android application #121 and #120 on Backend
+10. Solved issue #121 from backend (waiting on issue to be approved)
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Tasks scalability issue still has to be solved
+2. First PR took some time to be merged since is was the base for the authenticated fragments and Codacy alerted about some issues with the code and travis CI had to be set
+
+**Have they been resolved, and if so, how?**
+
+1. No
+2. Yes, it was merged, Codacy warnings were fixed, and travis CI integrated
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. Yes
+2. No
+
+**Is further assistance necessary to resolve existing issues?**
+
+1. Yes, need to have a discussion with mentors
+
+**What do you plan to accomplish next week?**
+
+1. Complete User and MentorshipRelation arc
+2. Decide on Tasks scalability issue
+3. Off-board the project
+
+**How does your progress compare to your project schedule?**
+
+Late on the Android application
+
+**Blog post for Week:** Google Summer of Code | Coding Period | Week 12

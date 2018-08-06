@@ -586,4 +586,4 @@ Late on the Android application
 
 Late on the Android application
 
-**Blog post for Week:** Google Summer of Code | Coding Period | Week 12
+**Blog post for Week:** [Google Summer of Code | Coding Period | Week 12](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-12-e14533ce7159)

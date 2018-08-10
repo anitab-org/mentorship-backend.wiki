@@ -33,7 +33,7 @@ The next table explains more of the image above.
 | CANCELLED | Both Users participation in a current relation (E.g.: User 1 and User 2) | Any of the 2 Users participating in the relation can cancel the current relation both on the frontend application or backend API                      | Sets only if the relation is in the ACCEPTED state |
 | COMPLETED | A cron job running every day 23h59 (automatically)                       | A cron job in the backend iterates over every mentorship relation, in the ACCEPTED state, and sets this states for relations that passed the end date | Sets only if the relation is in the ACCEPTED state |
 
-**Note:** Even though is not representd in the previous image, the User that sent the mentorship request can delete the request if its state wasn't changed by the receiving User.
+**Note:** Even though is not represented in the previous image, the User that sent the mentorship request can delete the request if its state wasn't changed by the receiving User.
 
 ----
 

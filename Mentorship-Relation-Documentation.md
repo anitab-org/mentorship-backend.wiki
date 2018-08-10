@@ -37,6 +37,6 @@ The next table explains more of the image above.
 
 ----
 
-_If you feel this documentation can be improved or has a bug please contact us on Slack or create an issue on GitHub to suggest improvements. We welcome every type of contributions!_
+_If you feel this documentation can be improved or has a bug please contact us at [Systers Open Source Slack](http://systers.io/slack-systers-opensource/) or create an issue on GitHub to suggest improvements. We welcome every type of contributions!_
 
 

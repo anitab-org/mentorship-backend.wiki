@@ -4,6 +4,7 @@
 * [About Systers](http://systers.io/)
 * [Getting Started](https://github.com/systers/mentorship-backend/labels/First%20Timers%20Only)
 * [How to Contribute](How-to-Contribute)
+   * [Commit Message Style Guide](Commit-Message-Style-Guide)
 
 **Documentation**
 
@@ -12,7 +13,8 @@
 * Database Design
 * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
 * [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
-* [Commit Message Style Guide](Commit-Message-Style-Guide)
+* Concepts
+    * [Mentorship Relation](Mentorship-Relation-Documentation)
 
 **GSoC Students**
 

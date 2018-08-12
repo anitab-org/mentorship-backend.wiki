@@ -24,9 +24,11 @@ I'm an Android Developer and MSc student from Portugal. I'm in the final year of
 
 You can find my updates here: [Weekly Blog post and report status links, Scrum Check-ins, PRs sent](https://docs.google.com/document/d/1OpD7T6Ge0dEEnKBwEuc3Yw2tOUA636m_LXsH9UXB2t8/edit?usp=sharing).
 
-## Final Demo
+## Final Demo and Report
 
-You can find my [final demo here](https://www.youtube.com/watch?v=xRZrdR47R-w)!
+You can find...
+- [My final Demo here](https://www.youtube.com/watch?v=xRZrdR47R-w)!
+- [My final Report here](https://gist.github.com/isabelcosta/413e5a58529b7be9cdb57dddc08fec01)
 
 ## Weekly Status Report for Week 1
 

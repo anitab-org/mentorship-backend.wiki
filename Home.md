@@ -4,7 +4,7 @@ Welcome to Mentorship System Backend Wiki!
 
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. This is the backend of this system. This idea was proposed by [Isabel](https://github.com/systers/mentorship-backend/wiki/GSoC-2018-Isabel-Costa) for Google Summer of Code 2018 edition.
 
-You can learn more about the idea throough ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
+You can learn more about the idea through ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
 
 # Systers Open Source
 

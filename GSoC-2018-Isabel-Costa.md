@@ -1,5 +1,8 @@
 # Isabel Costa
 
+I proposed and worked on Mentorship System Backend and Android application. I was mentored by
+[Dilushi](https://github.com/Dilu9218), [Murad](https://github.com/m-murad), [Roopal](https://github.com/roopalJazz) and [May](https://github.com/exactlymay) as an admin. 
+
 ## Work Hours
 
 | Days      | Hours (WEST = GMT+01) | Meeting                                 | Tool            |

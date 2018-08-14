@@ -6,6 +6,8 @@ Mentorship System is an application that matches women in tech to mentor each ot
 
 You can learn more about the idea through ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
 
+You can find the Android application that uses this backend here: [systers/mentorship-android](https://github.com/systers/mentorship-android)
+
 # Systers Open Source
 
 Systers is an international community for all women involved in the technical aspects of computing. We welcome the participation of women technologists of all ages and at any stage of their studies or careers.

@@ -1,10 +1,10 @@
 These are the main base concepts of the application:
 
-- **User:**  User represents a user of the application. A user that logs into the Mentorship System. The User can have two roles, mentor or mentee. The user can also be in the app and not assume any of these rules
+- **User:**  User represents a person that is registered in the application. This has the capability to log in into the Mentorship System. The User can have two roles in the system: mentor or mentee. The user can also be in the app and not assume any of these rules.
 
-- **Mentorship Relation:** A mentorship relation represents a relation between a mentor and a mentee. Both parties can have data shared, which are viewed only by them. This data includes tasks and meetings. This also has information that represents a mentorship agreement between both mentor and mentee.
+- **Mentorship Relation:** A mentorship relation represents a relation between a mentor and a mentee, i.e., two users of the system. It has a time limit, i.e., it can only last for a certain period of time agreed upon by both parties. They can have data shared which are viewed only by them. This data includes tasks, meetings, notes from the agreement between the two users. It also holds information that represents a mentorship agreement between both the mentor and mentee, containing a description of the relation, end date and indication of who assumes the role of mentor and mentee.
 
-- **Task:** A task is something that the mentor can assign to the mentee. This tasks can be completed, i.e., marked as achieved by the mentor, and have due dates, as a reminder of the deadline.
+- **Task:** A task is an assignment that both the mentor and the mentee can create related to a Mentorship Relation. This tasks can be completed, and only then they become achievements of the relation.
 
 _**Note:** This next concept was a part of the initial proposal, not yet implemented._
 

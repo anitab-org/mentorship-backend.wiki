@@ -593,3 +593,55 @@ Late on the Android application
 Late on the Android application
 
 **Blog post for Week:** [Google Summer of Code | Coding Period | Week 12](https://medium.com/isabel-costa-gsoc/google-summer-of-code-coding-period-week-12-e14533ce7159)
+
+----
+
+## Weekly Status Report for Week 13 [Optional]
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted PR #123 for restructuring MentorshipRelation response to include Name (backend)
+2. Submit PR for listing Members Screen and Check others’ profiles (android)
+3. Had 1:1 with May
+4. Had 2 1:1s with Murad
+5. [Backend] Solve issue #124 on backend and sent PR #126
+6. Attended Weekly Meeting
+7. Removed “Program: GSoC” labels and added “Status: Available” to issues not completed during the program and ready to be worked by any contributor
+8. Created Wiki page with references to UI Design on systers/mentorship-android repo
+9. Created Wiki pages to explain a mentorship relation stages and states on systers/mentorship-android and systers/mentorship-backend repo
+11. [Android] Submit PR for Requests Screen
+12. Presented Final Demo
+13. Finished GSoC Final Report
+14. [Backend] Submitted Tasks feature
+15. Submitted Final Evaluations
+16. Submitted PR for README
+17. Started improving GitHub Wiki documentation
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Tasks scalability issue
+2. Final Demo
+
+**Have they been resolved, and if so, how?**
+
+1. Yes its done!
+2. Yes, its done!
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. No
+2. No
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+Help newcomers start working on issues and make the project welcome to everyone
+
+**How does your progress compare to your project schedule?**
+
+Ready to be worked on and welcome contributors!
+
+**Final Blog post:** Google Summer of Code final remarks (soon)

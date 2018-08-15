@@ -7,7 +7,7 @@ A **Mentorship Relation request** is when a User sends a sort of contract in whi
 Considering two users, _User 1_ and _User 2_. Let's say _User 1_ sends a mentorship request to _User 2_ (next image illustrates this).
 
 <p align="center">
-  <img alt="[User 1 sends a mentorship relation request to User 2" src="https://user-images.githubusercontent.com/11148726/43965132-68650400-9cb6-11e8-8667-92a181823845.png">
+  <img alt="User 1 sends a mentorship relation request to User 2" src="https://user-images.githubusercontent.com/11148726/43965132-68650400-9cb6-11e8-8667-92a181823845.png">
 </p>
 
 Looking at the next image, you can consider these 3 stages:

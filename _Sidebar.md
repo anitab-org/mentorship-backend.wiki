@@ -10,7 +10,7 @@
 
 * Project Requirements
 * Setup and Install
-    * [Fork, Clone and Remote](Fork%2C-Clone-%26-Remot
+    * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
 * Database Design
 * [Tech Stack](Tech-Stack)
 * How to use Swagger

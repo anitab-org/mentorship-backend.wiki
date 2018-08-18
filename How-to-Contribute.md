@@ -14,7 +14,9 @@ There are many ways you can contribute to this project.
 
 ## Code
 
-You can help on the development. You can check the contribution guidelines for this, `CONTRIBUTE.md` file inside `.github` folder.
+You can help on the development. You can check the contribution guidelines for this, `CONTRIBUTING.md` file inside `.github` folder.
+
+Before starting to contribute make sure to check our [Commit Message Style Guide](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide)
 
 You can check existing issues that are available and not assigned to anyone. You can filter also issues with labels such as [Category: Coding](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Coding%22) which are available [Status: Available](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22).
 

@@ -26,7 +26,7 @@ You can find a bugs while testing and submit an issue to solve them.
 
 ## Quality Assurance
 
-You can test the backend for bugs. We have a [Quality Assurance Google Docs](https://docs.google.com/document/d/1kStdMWK9K93zlsjIFbU2fODE98NK3a4nJGtYtBEyrlo/) to help you with test cases to lookup these bugs.
+You can test the backend for bugs. We have a set of [Quality Assurance Test Cases](https://github.com/systers/mentorship-backend/wiki/Quality-Assurance) to help you with test the backend to lookup these bugs.
 
 You can also lookup [issues with the "Category: Quality Assurance"](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Quality+Assurance%22) label! 
 

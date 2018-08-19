@@ -4,12 +4,11 @@
 - **Framework:** [Flask](http://flask.pocoo.org/)
 - **Flask Extensions:** [Flask-RESTPlus](https://flask-restplus.readthedocs.io/en/stable/), [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org), [Flask-JWT-Extended](https://flask-jwt-extended.readthedocs.io/en/latest/), [Flask-Mail](https://pythonhosted.org/Flask-Mail)
 - **Hosting Service:** Amazon Web Services (AWS)
-- **Database:** Relational type
+- **Database:** Relational
 
 ## Why use Flask framework?
 
-To be continued ...
-Since this project had to be completed during the
+The GSoC student did not have experience with backend and the mentors had experience with python. One of the mentors suggested Flask framework since it was fairly simple to pick up and quickly bootstrap a REST API application.
 
 ## Why use Flask-RESTPlus?
 

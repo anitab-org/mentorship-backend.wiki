@@ -64,7 +64,7 @@ Another way to do this in flask applications is by having a file called `.env` w
 - Content of `.env` file:
 
 ```
-export FLASK_ENVIRONMENT_CONFIG=dev
-export SECRET_KEY='some_random_key'
+FLASK_ENVIRONMENT_CONFIG=dev
+SECRET_KEY='some_random_key'
 (...)
 ```

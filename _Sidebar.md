@@ -15,9 +15,11 @@
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
 * Helpful Guides
     * [Using Swagger UI](Using-Swagger-UI)
+* Development
+    * [Tech Stack](Tech-Stack)
+    * [Application Architecture](Application-Architecture)
+    * User Authentication
 * Database Design
-* [Tech Stack](Tech-Stack)
-* [Application Architecture](Application-Architecture)
 * Initial Docs
     * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
     * [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)

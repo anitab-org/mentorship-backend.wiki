@@ -17,8 +17,6 @@ This document contains some examples of test cases for each feature implemented 
 - Nonrestricted API will have a marker -> (not restricted);
 - A user can login successfully only if the email is verified.
 
-# Test Cases
-
 ## Access to restricted APIs
 
 - This is the possible test cases when accessing a restricted API;

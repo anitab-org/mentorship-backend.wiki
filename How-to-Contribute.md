@@ -44,7 +44,7 @@ You may check issues labeled with [Category: Documentation/Training](https://git
 This documentation can be related with code, quality assurance test cases, the application features, anything related with this project. Here're some examples of documentation:
 - [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
 - [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
-- [Quality Assurance Documentation](https://docs.google.com/document/d/1kStdMWK9K93zlsjIFbU2fODE98NK3a4nJGtYtBEyrlo/)
+- [Quality Assurance Documentation](https://github.com/systers/mentorship-backend/wiki/Quality-Assurance)
 - [This wiki!](https://github.com/systers/mentorship-backend/wiki)
 - Coding the documentation of the deployed server [Swagger UI](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/)
 

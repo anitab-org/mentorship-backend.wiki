@@ -73,6 +73,25 @@ This document contains some examples of test cases for each feature implemented 
 | Change password to an empty password | Fail |
 | Change password to a password with white spaces | Fail |
 
+### Update User
+
+**Service:** PUT /user
+
+| Test Case                                                        | Outcome |
+|------------------------------------------------------------------|---------|
+| TBD                                                              | Success |
+| Change username to a username already being used by another User | Fail    |
+
+### Resend verification email
+
+**Service:** POST /user/resend_email
+
+| Test Case                                                                   | Outcome |
+|-----------------------------------------------------------------------------|---------|
+| Email in request body is an email from an existing user which is unverified | Success |
+| Email in request body does not belong to a registered User                  | Fail    |
+| Email in request body is from a Verified User                               | Fail    |
+
 ## Mentorship Relation
 
 ### Send request
@@ -130,6 +149,8 @@ This document contains some examples of test cases for each feature implemented 
 | User1 cancel a mentorship relation which the User1 is not involved with | Fail |
 
 ## Admins
+
+Only admin users have access to this.
 
 ### Assign a new admin
 

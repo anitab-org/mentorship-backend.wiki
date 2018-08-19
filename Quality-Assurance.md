@@ -1,7 +1,5 @@
 This document contains some examples of test cases for each feature implemented on the backend.
 
-### General Information
-
 **Live development server:** http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/
 
 **Tools:**

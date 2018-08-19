@@ -12,9 +12,10 @@
 * Setup and Install
     * [Environment Variables](Environment-Variables)
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
+* Helpful Guides
+    * [Using Swagger UI](Using-Swagger-UI)
 * Database Design
 * [Tech Stack](Tech-Stack)
-* How to use Swagger
 * [Application Architecture](Application-Architecture)
 * Initial Docs
     * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)

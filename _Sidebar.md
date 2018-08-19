@@ -10,6 +10,7 @@
 
 * Project Requirements
 * Setup and Install
+    * [Environment Variables](Environment-Variables)
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
 * Database Design
 * [Tech Stack](Tech-Stack)

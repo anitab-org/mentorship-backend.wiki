@@ -54,7 +54,7 @@ For this you can promote the project in whatever way you feel comfortable with.
 Here's some examples:
 - You can write blog posts about the project, something you learned from it, or you want to share with others;
 - Research about ways to improve the project and discuss it with the Community on the Slack;
-- Participate on the project's discussion on the #mentorship-system channel;
+- Participate on the project's discussion on the [#mentorship-system](https://systers-opensource.slack.com/messages/CAE8QK41L) channel;
 - Help other contributors or newcomers learn and understand the project;
 - etc ...
 

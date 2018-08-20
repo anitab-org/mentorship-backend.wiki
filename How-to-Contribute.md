@@ -23,14 +23,14 @@ You can check existing issues that are available and not assigned to anyone. You
 You can find a bugs while testing and submit an issue to solve them.
 
 **Tech Stack used:** Python, Flask, Flask-RESTPlus, Flask-SQLAlchemy, ...
+You can find more about [Tech Stack here](https://github.com/systers/mentorship-backend/wiki/Tech-Stack).
 
 ## Quality Assurance
 
 You can test the backend for bugs. We have a set of [Quality Assurance Test Cases](https://github.com/systers/mentorship-backend/wiki/Quality-Assurance) to help you with test the backend to lookup these bugs.
 
-You can also lookup [issues with the "Category: Quality Assurance"](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Quality+Assurance%22) label! 
-
-**If you find any bug you can report** by creating an issue, using the **Bug report template**.
+**If you find any bug you can report** by creating an issue, using the **Bug report template**. Here's a nice [example of a Bug Report issue](https://github.com/systers/mentorship-backend/issues/83). 
+These types of reports are very important because we can detect bugs in the backend and then create issues that fix these bugs. Also if you're not comfortable with the code you can just report a bugs you find, without having to suggest a solution on it, and thats a valuable contribution to the project.
 
 **Tools** you can use to do this:
 - Create disposable emails with https://temp-mail.org/ to create accounts and verify them, throught this temporary emails; 
@@ -39,7 +39,8 @@ You can also lookup [issues with the "Category: Quality Assurance"](https://gith
 
 ## Documentation
 
-You can always suggest improvements on the existing documentation and even help developing it. 
+Documnetation is a very important part of Open Source. These is what new contributors use to learn about the project before starting to contribute. You can always suggest improvements on the existing documentation and even help developing it.
+
 You may check issues labeled with [Category: Documentation/Training](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Documentation%2FTraining%22)
 This documentation can be related with code, quality assurance test cases, the application features, anything related with this project. Here're some examples of documentation:
 - [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)

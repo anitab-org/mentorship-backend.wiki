@@ -23,6 +23,7 @@ You can check existing issues that are available and not assigned to anyone. You
 You can find a bugs while testing and submit an issue to solve them.
 
 **Tech Stack used:** Python, Flask, Flask-RESTPlus, Flask-SQLAlchemy, ...
+
 You can find more about [Tech Stack here](https://github.com/systers/mentorship-backend/wiki/Tech-Stack).
 
 ## Quality Assurance

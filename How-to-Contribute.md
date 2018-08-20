@@ -16,13 +16,11 @@ There are many ways you can contribute to this project.
 
 You can help on the development. You can check the contribution guidelines for this, `CONTRIBUTING.md` file inside `.github` folder.
 
-Before starting to contribute make sure to check our [Commit Message Style Guide](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide)
+Before starting to contribute make sure to check our [Commit Message Style Guide](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide).
 
 You can check existing issues that are available and not assigned to anyone. You can filter also issues with labels such as [Category: Coding](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Coding%22) which are available [Status: Available](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22).
 
 You can find a bugs while testing and submit an issue to solve them.
-
-**Tech Stack used:** Python, Flask, Flask-RESTPlus, Flask-SQLAlchemy, ...
 
 You can find more about [Tech Stack here](https://github.com/systers/mentorship-backend/wiki/Tech-Stack).
 
@@ -35,7 +33,7 @@ These types of reports are very important because we can detect bugs in the back
 
 **Tools** you can use to do this:
 - Create disposable emails with https://temp-mail.org/ to create accounts and verify them, throught this temporary emails; 
-- **Swagger UI** provided in root of the deployed server. You can check the deployed server link in the the README.md file of the project.
+- **Swagger UI** provided in root of the deployed server. You can check the deployed server link in the the README.md file of the project. You can learn more about [how to use Swagger here](https://github.com/systers/mentorship-backend/wiki/Using-Swagger-UI).
 - [Postman](https://www.getpostman.com/) to make your HTTP requests to the backend without being limited by Swagger API. E.g.: With this you can see the results of not sending an autorization token, which with the Swagger UI you're not allowed to do it.
 
 ## Documentation

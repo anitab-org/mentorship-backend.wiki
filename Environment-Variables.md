@@ -37,7 +37,7 @@ Email verification is when a user registers into the application and to be able 
 
 | Environment Variable | Description                                                                                                     | Example                |
 |----------------------|-----------------------------------------------------------------------------------------------------------------|------------------------|
-| MAIL_DEFAULT_SENDER  | Email used to send email verification emails. This is in string format.                                         | 'some_email@gmail.com' |
+| MAIL_DEFAULT_SENDER  | Email used to send email verification emails. This is in string format.                                         | 'some_username@gmail.com' |
 | MAIL_SERVER          | SMTP server address/name used by the email account that sends the verification emails. This is in string format. | 'smtp.gmail.com'       |
 | APP_MAIL_USERNAME    | Username of the email account used to send verification emails. This is in string format.                       | 'some_username'        |
 | APP_MAIL_PASSWORD    | Password of the email account used to send verification emails. This is in string format.                       | 'some_password'        |

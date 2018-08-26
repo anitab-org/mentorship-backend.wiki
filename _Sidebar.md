@@ -18,7 +18,7 @@
 * Development
     * [Tech Stack](Tech-Stack)
     * [Application Architecture](Application-Architecture)
-    * User Authentication
+    * [User Authentication](User-Authentication)
 * Database Design
 * Initial Docs
     * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)

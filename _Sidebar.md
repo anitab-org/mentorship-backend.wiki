@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/systers/mentorship-backend/wiki)
 * [About Systers](http://systers.io/)
-* [Getting Started](https://github.com/systers/mentorship-backend/labels/First%20Timers%20Only)
+* [Getting Started](Getting-Started)
 * [How to Contribute](How-to-Contribute)
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Quality Assurance Test Cases](Quality-Assurance)

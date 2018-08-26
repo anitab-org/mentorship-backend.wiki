@@ -6,6 +6,8 @@ In short, when a user logs in, the user will receive an authentication token (e.
 
 You can get an access token once you are registered into the backend. Here's a quick tutorial on [how to login using Swagger UI](https://github.com/systers/mentorship-backend/wiki/Using-Swagger-UI) provided by the deployed server.
 
+The user can then use this `access_token` when using a protected/restricted API, such as, `GET /user` API. To access this the client has to send the `access_token` in the header of the HTTP request, following this format: "Autorization: Bearer `access_token`".
+
 ## Example
 
 Here's an inside look at an `access_token` using [jwt.io](https://jwt.io) Debugger.

@@ -4,7 +4,7 @@ Welcome to Mentorship System Backend Wiki!
 
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. This is the backend of this system.
 
-This project was proposed as [an original project of Google Summer of Code](https://summerofcode.withgoogle.com/projects/#5331289322815488) 2018 edition, by [Isabel Costa](https://github.com/isabelcosta). Isabel was mentored by [Dilushi](https://github.com/Dilu9218), [Murad](https://github.com/m-murad), [Roopal](https://github.com/roopalJazz) and [May](https://github.com/exactlymay) as an admin.
+This project was proposed as [an original project of Google Summer of Code](https://summerofcode.withgoogle.com/projects/#5331289322815488) 2018 edition, by [Isabel Costa](https://github.com/isabelcosta). Isabel was mentored by [Dilushi](https://github.com/Dilu9218), [Murad](https://github.com/m-murad), [Roopal](https://github.com/roopalJazz) and [May](https://github.com/exactlymay) as a project manager.
 
 You can learn more about the idea through ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
 
@@ -20,11 +20,11 @@ In order to engage with the community, you can sign up on [Systers Open Source S
 
 # Code of Conduct
 
-A primary goal of Systers is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
+A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
 See the full [Code of Conduct](http://systers.io/code-of-conduct) and the [Reporting Guidelines](http://systers.io/reporting-guidelines).
 
 # Contact
 
-You can reach us on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
+You can reach us at [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
 This project is discussed on the **#mentorship-system** channel. Feel free to ping the **@mentorship-team on Slack** about this project.

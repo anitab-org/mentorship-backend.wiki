@@ -11,7 +11,7 @@
 
 * Project Requirements
 * Setup and Install
-    * [Environment Variables](Environment-Variables)
+    * [Export Environment Variables](Environment-Variables)
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
 * Helpful Guides
     * [Using Swagger UI](Using-Swagger-UI)

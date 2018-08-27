@@ -9,7 +9,7 @@ Here's what you can do to know more about the project:
 
 ## Choose a working item
 
-1. Check the [available](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22) or [first timers only](https://github.com/systers/mentorship-backend/labels/First%20Timers%20Only) issues, that are the ones that you can work on;
+1. Check the [available](https://github.com/systers/mentorship-backend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22) issues (that anyone can contribute to) or [first timers only](https://github.com/systers/mentorship-backend/labels/First%20Timers%20Only) issues (just for first time contributors in this project);
 2. Choose one issue you want to work on;
 3. Ask maintainers, on the issue's comment section, if you can work on it;
 4. Once you get approval you can start working on it!

@@ -156,9 +156,10 @@ Only admin users have access to this.
 
 | Test Case       | Outcome |
 | ------------- | ------------- |
-| A User which is an Admin, assigns admin role to a non admin user ( both users should have email verified) | Success |
-| A User which is not an Admin, assigns admin role to any user (does not matter if the user being assigned is admin or not)  | Fail |
-| A User which is not an Admin, assigns admin role to itself | Fail |
+| An Admin User assigns admin role to a non-admin user ( both users should have email verified) | Success |
+| A User which is not an Admin assigns admin role to any user (does not matter if the user being assigned is admin or not)  | Fail |
+| A User which is not an Admin assigns admin role to itself | Fail |
+| An Admin User assigns admin role to a non-existent User | Fail |
 
 ### Revoke a admin role
 

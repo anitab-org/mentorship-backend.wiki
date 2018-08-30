@@ -161,9 +161,16 @@ Only admin users have access to this.
 | A User which is not an Admin assigns admin role to itself | Fail |
 | An Admin User assigns admin role to a non-existent User | Fail |
 
-### Revoke a admin role
+### Revoke an admin role
 
 **Service:** POST /admin/remove
 
-[TODO this table]
+| Test Case       | Outcome |
+| ------------- | ------------- |
+| Revoking an admin user which is an admin, when the current user is an admin | Success |
+| Revoking a non-admin user, when the current user is an admin | Fail |
+| Revoking a non-existent user | Fail |
+| Revoke self the admin role when self is the only admin | Fail |
+| Revoke self the admin role when self is not the only admin | Success |
+| Revoking an admin user, when the current user is not an admin | Fail |
 

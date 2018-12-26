@@ -1,8 +1,4 @@
-This page shows how to use Swagger UI on the Backend.
-
-## How to Log in
-
-This section shows how to log in a user and then use the User token to access a restricted API.
+This page shows how to log in a user and then use the User token to access a restricted API.
 
 1. Go to POST /login API under Users section and click "Try it out" button:
 

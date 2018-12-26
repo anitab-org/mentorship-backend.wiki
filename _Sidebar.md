@@ -14,7 +14,8 @@
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
     * [Export Environment Variables](Environment-Variables)
 * Helpful Guides
-    * [Using Swagger UI](Using-Swagger-UI)
+    * [Log in using Swagger UI](Using-Swagger-UI)
+    * [Register a new user using Swagger UI](Register-a-new-user-using-Swagger)
 * Development
     * [Tech Stack](Tech-Stack)
     * [Application Architecture](Application-Architecture)

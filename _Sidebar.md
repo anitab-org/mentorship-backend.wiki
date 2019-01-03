@@ -16,6 +16,7 @@
 * Helpful Guides
     * [Log in using Swagger UI](Log-in-using-Swagger-UI)
     * [Register a new user using Swagger UI](Register-a-new-user-using-Swagger)
+    * Export swagger.json file
 * Development
     * [Tech Stack](Tech-Stack)
     * [Application Architecture](Application-Architecture)

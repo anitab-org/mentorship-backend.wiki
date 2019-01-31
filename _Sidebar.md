@@ -13,14 +13,11 @@
 * Setup and Install
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
     * [Export Environment Variables](Environment-Variables)
-* Helpful Guides
-    * [Log in using Swagger UI](Log-in-using-Swagger-UI)
-    * [Register a new user using Swagger UI](Register-a-new-user-using-Swagger)
-    * Export swagger.json file
 * Development
     * [Tech Stack](Tech-Stack)
     * [Application Architecture](Application-Architecture)
     * [User Authentication](User-Authentication)
+    * [Useing Backend Swagger UI](Using-Backend-Swagger-UI)
 * Database Design
 * Initial Docs
     * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)

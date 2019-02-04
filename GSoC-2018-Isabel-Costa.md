@@ -647,4 +647,4 @@ Help newcomers start working on issues and make the project welcome to everyone
 
 Ready to be worked on and welcome contributors!
 
-**Final Blog post:** Google Summer of Code final remarks (soon)
+**Final Blog post:** [Google Summer of Code final remarks](https://medium.com/isabel-costa-gsoc/gsoc-with-systers-community-closure-43d8e135c153)

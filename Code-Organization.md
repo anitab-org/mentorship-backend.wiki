@@ -23,7 +23,3 @@ This page explains how the project is structured.
 | config.py         | Has the different set of configurations the app can run with                                            |
 | run.py            | Main entry point of the app                                                                             |
 | requirements.txt  | Describes all dependencies of the app                                                                   |
-
-### Creating an API
-
-To be continued ...

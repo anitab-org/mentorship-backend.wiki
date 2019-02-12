@@ -15,7 +15,7 @@
     * [Export Environment Variables](Environment-Variables)
 * Development
     * [Tech Stack](Tech-Stack)
-    * [Application Architecture](Application-Architecture)
+    * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)
     * [Useing Backend Swagger UI](Using-Backend-Swagger-UI)
 * Database Design

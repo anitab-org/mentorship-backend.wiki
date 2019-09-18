@@ -17,7 +17,7 @@
     * [Tech Stack](Tech-Stack)
     * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)
-    * [Useing Backend Swagger UI](Using-Backend-Swagger-UI)
+    * [Using Backend Swagger UI](Using-Backend-Swagger-UI)
 * Database Design
 * Initial Docs
     * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)

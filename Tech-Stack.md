@@ -14,7 +14,7 @@ The GSoC student did not have experience with backend and the mentors had experi
 
 Flask-RESTPlus is the core of this backend, The REST API is built using this flask extension. The main advantage is that it supports Swagger Documentation.
 
-You can know more about how to use Swagger in this Wiki page.
+You can know more about how to use Swagger in [this Wiki page](Using-Backend-Swagger-UI).
 
 ## Why use Flask-JWT-Extended?
 

@@ -26,5 +26,5 @@ See the full [Code of Conduct](http://systers.io/code-of-conduct) and the [Repor
 
 # Contact
 
-You can reach us at [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
-This project is discussed on the **#mentorship-system** channel. Feel free to ping the **@mentorship-team on Slack** about this project.
+You can reach us at [AnitaB.org Open Source Zulip](https://anitab-org.zulipchat.com/).
+This project is discussed on the [#mentorship-system](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system) stream.

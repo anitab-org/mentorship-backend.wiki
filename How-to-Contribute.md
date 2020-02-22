@@ -66,6 +66,4 @@ In this backend we don't have a User interface but we have a mobile application,
 
 # One last thing...
 
-If you have any doubts about the project or how to contribute do not hesitate to ask questions on GitHub or on Slack. The community will do their best to help you out :)
-
-If you're not on Systers Open Source Slack you can sign up [right here](http://systers.io/slack-systers-opensource/)!
+If you have any doubts about the project or how to contribute do not hesitate to ask questions on GitHub or on [Zulip](https://anitab-org.zulipchat.com/). The community will do their best to help you out :)

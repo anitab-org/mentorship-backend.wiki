@@ -1,3 +1,5 @@
+# Environment Variables
+
 To run the backend you need to export environment variables. 
 
 These are the needed environment variables:

@@ -6,6 +6,7 @@
 * [How to Contribute](How-to-Contribute)
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Quality Assurance Test Cases](Quality-Assurance)
+    * [Maintainer Guidelines](Maintainer-Guidelines)
 
 **Documentation**
 

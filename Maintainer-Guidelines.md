@@ -2,13 +2,13 @@
 
 Make sure contributors are respecting the [Contribution Guidelines](https://github.com/anitab-org/mentorship-backend/blob/develop/.github/CONTRIBUTING.md).
 If they don't let them know about it: what is missing, what was disrespected?
-(nice to have) If you have time, thank them for their contributing to the project.
 
 ## Code Review
 
 * When possible get a second opinion before merging.
 * Make sure the PR has a link to the issue.
 * If you can, let them know why your change request makes sense.
+* (nice to have) If you have time, thank them for their contributing to the project.
 
 ## Merging PRs
 

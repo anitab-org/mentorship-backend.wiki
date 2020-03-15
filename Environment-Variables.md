@@ -1,3 +1,7 @@
+**Please consider the [environment-variables.md](https://github.com/anitab-org/mentorship-backend/blob/develop/docs/environment-variables.md) document as the more updated version**
+
+---
+
 To run the backend you need to export environment variables. 
 
 These are the needed environment variables:

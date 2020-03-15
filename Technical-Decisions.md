@@ -8,6 +8,7 @@
 **Outstanding decisions to review and discuss:**
 - Hard delete of entities from Mentorship System, vs masking information or only removing sensitive data
 - Mentorship Relation Tasks data model implemented other than JSON custom object
+- API versioning
 
 ## XX/XX/XX - Topic
 

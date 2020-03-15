@@ -16,6 +16,7 @@
     * [Export Environment Variables](Environment-Variables)
 * Development
     * [Tech Stack](Tech-Stack)
+    * [Technical Decisions](Technical-Decisions)
     * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)
     * [Using Backend Swagger UI](Using-Backend-Swagger-UI)

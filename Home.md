@@ -8,7 +8,7 @@ This project was proposed as [an original project of Google Summer of Code](http
 
 You can learn more about the idea through ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
 
-You can find the Android application that uses this backend here: [systers/mentorship-android](https://github.com/systers/mentorship-android)
+You can find the Android application that uses this backend here: [anitab-org/mentorship-android](https://github.com/anitab-org/mentorship-android)
 
 # Systers Open Source
 

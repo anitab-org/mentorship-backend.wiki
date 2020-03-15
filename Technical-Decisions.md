@@ -1,9 +1,9 @@
 **Table of Contents**
-- Why use AWS?
-- Tasks data model implementation
-- Why use Flask framework?
-- Why use Flask-RESTPlus?
-- Why use Flask-JWT-Extended instead of just Flask-JWT?
+- [Why use AWS?](#august-2018---why-use-aws)
+- [Tasks data model implementation](#july-2018---tasks-data-model-implementation)
+- [Why use Flask framework?](#may-2018---why-use-flask-framework)
+- [Why use Flask-RESTPlus?](#may-2018---why-use-flask-restplus)
+- [Why use Flask-JWT-Extended instead of just Flask-JWT?](#may-2018---why-use-flask-jwt-extended-instead-of-just-flask-jwt)
 
 **Outstanding decisions to review and discuss:**
 - Hard delete of entities from Mentorship System, vs masking information or only removing sensitive data

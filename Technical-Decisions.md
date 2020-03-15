@@ -1,10 +1,17 @@
+**Table of Contents**
+- Why use AWS?
+- Tasks data model implementation
+- Why use Flask framework?
+- Why use Flask-RESTPlus?
+- Why use Flask-JWT-Extended instead of just Flask-JWT?
+
+**Outstanding decisions to review and discuss:**
+- Hard delete of entities from Mentorship System, vs masking information or only removing sensitive data
+- Mentorship Relation Tasks data model implemented other than JSON custom object
+
 ## XX/XX/XX - Topic
 
-To do as we go
-
----
-
-Below there are decisions taken during Google Summer of Code 2018
+N/A
 
 ## August 2018 - Why use AWS?
 

@@ -15,16 +15,16 @@ AWS is being used since other previous projects were using AWS as well, such as 
 Due to concerns regarding a problem of scalability with saving Tasks into the relational database as an entity, we identified the potential issue.
 
 **Problem:** Tasks of a mentorship relation are easy to grow in number. Let's imagine at a certain time in the future we have 500 relations and each of them having 50 tasks (50 per each relation). That’s in total 500*50 tasks scattered through the Tasks table, and to get tasks from a specific current relation, a cursor will have to iterate over the whole table. This causes a scalability issue.
+
 **Potential solution:** We agreed that we would search a solution for this besides saving as a string.
 
-After some research about this Isabel found that SQLAlchemy allows to use JSON objects, and MySQL since version 5.7 allows this to happen:
+After some research about this Isabel found that SQLAlchemy allows to use of JSON objects, and MySQL since version 5.7 allows this to happen:
 - http://docs.sqlalchemy.org/en/latest/core/type_basics.html#sqlalchemy.types.JSON
 - https://stackoverflow.com/a/15367769/6094482
 
-Here's [Google Docs where Isabel tried to document this discussion at the time](https://docs.google.com/document/d/1Bm0SAPSKjxZNRkDsvklPdtbHxLXsHQpsPLz4m18nzC4/edit?usp=sharing) **although the thread may have more useful info.**
-Here's a discussion thread I started about this issue and the solution we (me and mentors) decided to approach:
-- [Initial message](https://systers-opensource.slack.com/archives/C0S15BFNX/p1532623507000096), here is the [thread](https://systers-opensource.slack.com/archives/C0S15BFNX/p1532624183000470). The initial message explains the problem and why we decided to go with JSON objects.
+Here's [Task Scalability Google Docs](https://docs.google.com/document/d/1Bm0SAPSKjxZNRkDsvklPdtbHxLXsHQpsPLz4m18nzC4/edit?usp=sharing) where Isabel tried to document a discussion at the time with mentors. We decided to go with JSON format to store the tasks list, but we agreed to review this model later after GSoC.
 
+Some ideas were thrown since then: Using Postgres directly instead of the SQLAlchemy abstraction, using indexing, creating the Tasks model anyways?!
 
 ## May 2018 - Why use Flask framework?
 

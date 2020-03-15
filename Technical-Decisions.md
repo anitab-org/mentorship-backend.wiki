@@ -26,6 +26,8 @@ Here's [Task Scalability Google Docs](https://docs.google.com/document/d/1Bm0SAP
 
 Some ideas were thrown since then: Using Postgres directly instead of the SQLAlchemy abstraction, using indexing, creating the Tasks model anyways?!
 
+By the way, this was implemented on [PR #128](https://github.com/anitab-org/mentorship-backend/pull/128).
+
 ## May 2018 - Why use Flask framework?
 
 The GSoC student did not have experience with backend and the mentors had experience with python. One of the mentors suggested Flask framework since it was fairly simple to pick up and quickly bootstrap a REST API application.

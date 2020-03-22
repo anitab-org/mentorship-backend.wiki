@@ -16,6 +16,7 @@
     * [Export Environment Variables](Environment-Variables)
 * Development
     * [Tech Stack](Tech-Stack)
+    * [Coding Standards](Coding-Standards)
     * [Technical Decisions](Technical-Decisions)
     * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)

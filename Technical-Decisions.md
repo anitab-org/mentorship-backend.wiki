@@ -8,7 +8,7 @@
 **Outstanding decisions to review and discuss:**
 - Hard delete of entities from Mentorship System, vs masking information or only removing sensitive data ([#delete-entities topic on Zulip](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/deleting-entities))
 - Mentorship Relation Tasks data model implemented other than JSON custom object ([#task implementation topic on Zulip](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system/topic/Tasks.20implementation))
-- API versioning ([PR #481](https://github.com/anitab-org/mentorship-backend/issues/481))
+- API versioning ([Issue #481](https://github.com/anitab-org/mentorship-backend/issues/481))
 
 ## XX/XX/XX - Topic
 

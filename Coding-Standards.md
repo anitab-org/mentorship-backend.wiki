@@ -7,3 +7,7 @@ We follow the Comments and Docstrings guidelines from [this style guide](https:/
 ### Type Hints
 
 We use [type hints (PEP 484)](https://www.python.org/dev/peps/pep-0484/) which came with Python 3.5 to ease development experience and understand the functions signature better. For reference, this started with [PR #354](https://github.com/anitab-org/mentorship-backend/pull/354).
+
+### String interpolation
+
+We use f-strings as referred in [PEP 498 -- Literal String Interpolation](https://www.python.org/dev/peps/pep-0498/).

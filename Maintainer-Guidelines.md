@@ -9,12 +9,13 @@ If they don't let them know about it: what is missing, what was disrespected?
 * Make sure the PR has a link to the issue.
 * If you can, let them know why your change request makes sense.
 * (nice to have) If you have time, thank them for contributing to the project.
+* **Make sure that, if the PR changes actual code, to properly test it or wait for someone to confirm the behavior**
 
 ## Merging PRs
 
 **TL;DR:**
-1. Select "Squash and Merge"
-2. Edit commit if necessary to follow standards and PR id
+1. Select "Squash and Merge".
+2. Edit commit if necessary to follow our [style guide](https://github.com/anitab-org/mentorship-backend/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
 
 **Long version:**
 

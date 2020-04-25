@@ -2,7 +2,7 @@ These are some of the standards we choose to follow in this project. These might
 
 ### Docstrings
 
-We follow the Comments and Docstrings guidelines from [this style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings).
+We follow the Comments and Docstrings guidelines from [this style guide](https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings).
 
 ### Type Hints
 

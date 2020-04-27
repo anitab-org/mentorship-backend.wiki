@@ -12,6 +12,12 @@ We use [type hints (PEP 484)](https://www.python.org/dev/peps/pep-0484/) which c
 
 We use f-strings as referred in [PEP 498 -- Literal String Interpolation](https://www.python.org/dev/peps/pep-0498/).
 
+Example:
+```python
+my_name = "Jane Doe"
+greetings = f"My name is {my_name}!"
+```
+
 ### HTTP Status codes
 
 Instead of using HTTP status codes hardcoded in literal format, we use [HTTPStatus module](https://docs.python.org/3/library/http.html) codes

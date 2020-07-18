@@ -20,4 +20,12 @@ greetings = f"My name is {my_name}!"
 
 ### HTTP Status codes
 
-Instead of using HTTP status codes hardcoded in literal format, we use [HTTPStatus module](https://docs.python.org/3/library/http.html) codes
+Instead of using HTTP status codes hardcoded in literal format, we use [HTTPStatus module](https://docs.python.org/3/library/http.html) codes.
+
+Example:
+```python
+from http import HTTPStatus
+
+def ok_status_code:
+    return HTTPStatus.OK #200
+```

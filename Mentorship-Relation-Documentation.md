@@ -35,8 +35,3 @@ The next table explains more of the image above.
 
 **Note:** Even though is not represented in the previous image, the User that sent the mentorship request can delete the request if its state wasn't changed by the receiving User.
 
-----
-
-_If you feel this documentation can be improved or has a bug please contact us at [Systers Open Source Slack](http://systers.io/slack-systers-opensource/) or create an issue on GitHub to suggest improvements. We welcome every type of contributions!_
-
-

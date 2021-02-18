@@ -28,6 +28,7 @@
 * [Main Concepts](Main-Base-Concepts)
     * [Mentorship Relation](Mentorship-Relation-Documentation)
 * [Future ideas](Future-ideas)
+* [OSH Designs](OSH-Designs)
 
 **GSoC Students**
 
